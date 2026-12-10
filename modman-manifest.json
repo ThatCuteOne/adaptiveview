@@ -2,12 +2,22 @@
   "format": 2,
   "versions": [
     {
-      "timestap": "2026-08-24T12:27:15.872891576Z",
+      "timestamp": "2026-08-24T12:27:15.872891576Z",
       "game_versions": [
         "26.2",
         "26.3"
       ],
       "version_name": "v2.4.5-beta1",
+      "depends_on": [
+        "P7dR8mSH"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T18:13:36.136815219Z",
+      "game_versions": [
+        "26.4"
+      ],
+      "version_name": "v2.4.5+26.4",
       "depends_on": [
         "P7dR8mSH"
       ]
